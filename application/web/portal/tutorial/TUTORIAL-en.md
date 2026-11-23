@@ -41,7 +41,7 @@ RAPTOR_DB_USERNAME=root
 RAPTOR_DB_PASSWORD=
 ```
 
-There is no SQL to write. Opening `http://localhost:8000/` creates every table and the seed data automatically. Sign in to the admin panel at `http://localhost:8000/dashboard` with the initial user `admin` / password `password` - change the password right after signing in.
+There is no SQL to write. Opening `http://localhost:8000/` creates every table and the seed data automatically. Sign in to the admin panel at `http://localhost:8000/dashboard` with the initial user `admin` / password `password` - change the password right after signing in (account menu at the top right - Change password).
 
 ## 3. Model - PostsModel
 

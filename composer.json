@@ -1,8 +1,8 @@
 {
     "name": "codesaur/codesaur.net",
     "extra": {
-        "version": "1.0.51",
-        "modified": "2026-11-23 19:41"
+        "version": "1.0.52",
+        "modified": "2026-11-27 20:03"
     },
     "type": "project",
     "description": "codesaur.net - codesaur экосистемийн (Raptor framework болон багцууд) албан ёсны портал",

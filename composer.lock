@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e522cb749bcd35a8b03cd9ee36211c1b",
+    "content-hash": "287a8d06d84023ee021a0ac7e73b9f01",
     "packages": [
         {
             "name": "codesaur/container",

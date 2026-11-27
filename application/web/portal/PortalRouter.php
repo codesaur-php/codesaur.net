@@ -32,9 +32,5 @@ class PortalRouter extends Router
         $this->GET('/docs', [DocsController::class, 'index'])->name('docs');
         $this->GET('/docs/{key}', [DocsController::class, 'doc'])->name('docs-package');
         $this->GET('/docs/{key}/{doc}', [DocsController::class, 'doc'])->name('docs-doc');
-
-        // Google Play-д нийтлэгдсэн аппуудын нууцлалын бодлого (/privacy/{app}).
-        // Аппын нэрийг PrivacyController::APPS whitelist-ээр шалгана.
-        $this->GET('/privacy/{app}', [PrivacyController::class, 'app'])->name('privacy-app');
     }
 }
